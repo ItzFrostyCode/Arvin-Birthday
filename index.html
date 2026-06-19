@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arvin's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Confetti library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="birthday-song" src="Indian man sings happy birthday.mp3"></audio>
+
+    <!-- State 1: Blank with Button -->
+    <div id="intro-screen" class="screen active">
+        <button id="click-me-btn">Click Me</button>
+    </div>
+
+    <!-- State 2: Happy Birthday Message -->
+    <div id="birthday-screen" class="screen">
+        <h1 class="birthday-text">Happy Birthday Kuya Arvin 🎉</h1>
+        <p class="birthday-subtext">From DJ and Joshua</p>
+    </div>
+
+    <!-- State 3: The Main Website (Portfolio) -->
+    <div id="main-content" class="screen">
+        <header class="main-header">
+            <nav class="navbar">
+                <div class="logo">Arvin Rhen</div>
+
+            </nav>
+        </header>
+
+        <section class="hero-section">
+            <div class="hero-left">
+                <h1 class="hero-title">Arvin<br><i>Rhen.</i></h1>
+
+            </div>
+            <div class="hero-right">
+                <div class="image-wrapper">
+                    <img src="1.jpeg" alt="Main Image" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="about-section">
+            <div class="about-left">
+                <div class="image-wrapper-about">
+                    <img src="9.jpeg" alt="Arvin" class="about-image">
+                </div>
+            </div>
+            <div class="about-right">
+                <h2 style="font-size: clamp(2rem, 3.5vw, 3.5rem); line-height: 1.2; margin-bottom: 20px;">HAPPY HAPPY BIRTHDAY TO OUR COUSIN <i>KUYA ARVIN!!!!!</i> YEYYY</h2>
+                <p style="margin-bottom: 15px; font-size: 1.1rem;">To our Kuya Arvin, Happy Happy Birthday to you. Thank you very much for the sacrifices, love and our you have given us both. We may not know how much you struggle in life and also to give blessings to us cousin, but we know that God Will bless you a hundred Folds in life. Kuya Arvin, Thank you very much for being a Blessing to us ni Joshua and dj.</p>
+                <p style="margin-bottom: 15px; font-size: 1.1rem; font-style: italic;">As it is said in psalms 20:4, May he Give you the desire of your heart and make all your plans succeed.</p>
+                <p style="font-size: 1.1rem;">Kuya whatever plan you have in life, May God Bless you with it and may he guide you in your life. and kuya Arvin, we both pray that you will succeed in life and May you continue to Serve God whole heartedly and we both pray ni Joshua na Gabayan ka nya sa journey mo as a living Being in Christ. God Bless Always Kuya Arvin And more birthdays to Come!!!!</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="gallery-header">
+                <h2>Captured<br><i>Moments.</i></h2>
+            </div>
+            <div class="gallery-grid">
+                <img src="1.jpeg" alt="Memory 1" class="gallery-img">
+                <img src="2.jpeg" alt="Memory 2" class="gallery-img">
+                <img src="3.jpeg" alt="Memory 3" class="gallery-img">
+                <img src="4.jpeg" alt="Memory 4" class="gallery-img">
+                <img src="5.jpeg" alt="Memory 5" class="gallery-img">
+                <img src="6.jpeg" alt="Memory 6" class="gallery-img">
+                <img src="7.jpeg" alt="Memory 7" class="gallery-img">
+                <img src="8.jpeg" alt="Memory 8" class="gallery-img">
+                <img src="9.jpeg" alt="Memory 9" class="gallery-img">
+                <img src="10.jpeg" alt="Memory 10" class="gallery-img">
+                <img src="11.jpeg" alt="Memory 11" class="gallery-img">
+                <img src="IMG_3727.jpg" alt="Memory 12" class="gallery-img">
+                <img src="13.jpeg" alt="Memory 13" class="gallery-img">
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-center" style="text-align: center; width: 100%; padding-top: 20px;">
+                <p style="color: #666; font-size: 1rem;">Created by Daniel Joseph Obido and Joshua Wayman A. Arabejo</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
